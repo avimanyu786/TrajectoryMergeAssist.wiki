@@ -22,7 +22,7 @@ To be able to use the tool, you would require the python-tk package.
 
 6. The 3 choices will be visible in the background terminal so that you can confirm your selections
 
-7. Click on Merge Trajectories
+7. Click on "Merge Trajectories"
 
 8. Wait until you see the "...Done!" message
 
