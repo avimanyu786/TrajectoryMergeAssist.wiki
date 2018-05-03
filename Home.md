@@ -2,7 +2,7 @@
 
 To be able to use the tool, you would require the python-tk package.
 
-1. Make sure you keep the TMA.py file to a directory containing the required input files and directories:
+1. Make sure you keep the TMA.py file in a directory containing the following required input files and directories:
 
    a. The -out.cms file
 
