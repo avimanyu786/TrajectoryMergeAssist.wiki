@@ -14,7 +14,7 @@ To be able to use the tool, you would require the python-tk package.
 
 3. Navigate to the directory on a terminal window and run:
 
-    `python TMA_v1.1.03.py`
+    `python TMA.py`
 
 4. Choose the -out.cms file
 
