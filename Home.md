@@ -1,31 +1,51 @@
 ## Welcome to the TrajectoryMergeAssist wiki!
 
-To be able to use the tool, you would require the python-tk package.
+To be able to use the tool, the `python-tk` or `tkinter` package would be required in addition to Python on Linux.
 
-1. Make sure you keep the TMA.py file in a directory containing the following required input files and directories:
+For systems like Ubuntu, Tkinter can be installed with a Linux terminal by the following command:
 
-   a. The -out.cms file
+`sudo apt-get install python-tk`
 
-   b. The first trajectory directory(ends with _trj)
+For Python3 on Ubuntu, the terminal command would be:
 
-   c. The second trajectory directory from an extended Desmond MD simulation.
+`sudo apt-get install python3-tk`
 
-2. It is strongly recommended to work with the above files from a location like /home/username/directory
+For CentOS type systems, the installation can be done via:
 
-3. Navigate to the directory on a terminal window and run:
+`sudo yum install tkinter`
+
+For Python3 on CentOS, the preferable command would be:
+
+`sudo yum install python34-tkinter`
+
+or
+
+`sudo yum install python36u-tkinter`
+
+Steps to use TrajectoryMergeAssist
+
+    1. The "TMA.py" file has to be present in a directory containing the following required input files and trajectories:
+
+    a. The "-out.cms" file
+
+    b. The first trajectory directory(ends with "_trj")
+
+    c. The second trajectory directory from an extended Desmond MD simulation.
+
+    2. It is strongly recommended to work with the above files from a location like `/home/username/directory`
+
+    3. Navigate to the directory on a terminal window and run:
 
     `python TMA.py`
 
-4. Choose the -out.cms file
+    4. Select the "-out.cms" file
 
-5. Navigate to the two "_trj" directories
+    5. Navigate to the two "_trj" directories
 
-6. The 3 choices will be visible in the background terminal so that you can confirm your selections
+    6. The 3 choices will be visible in the background terminal so that the selections can be confirmed.
 
-7. Click on "Merge Trajectories"
+    7. Click on "Merge Trajectories"
 
-8. Wait until you see the "...Done!" message
+    8. Wait until the "...Done!" message
 
-9. You will find your new merged trajectory along-with the new -out.cms file in the same working directory
-
-
+    9. The new merged trajectory along-with the new "-out.cms" file can be found in the same working directory.
