@@ -34,7 +34,7 @@ or
 
 2.  It is strongly recommended to work with the above files from a location like:
     
-    ``/home/username/directory``
+    ``/home/username/directory/``
 
 3.  Navigate to the directory on a terminal window and run:
 
