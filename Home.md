@@ -32,7 +32,9 @@ or
 
     c. The second trajectory directory from an extended Desmond MD simulation.
 
-2.  It is strongly recommended to work with the above files from a location like ``/home/username/directory``
+2.  It is strongly recommended to work with the above files from a location like:
+    
+    ``/home/username/directory``
 
 3.  Navigate to the directory on a terminal window and run:
 
