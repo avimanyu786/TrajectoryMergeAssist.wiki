@@ -1,6 +1,6 @@
 ## Welcome to the TrajectoryMergeAssist wiki!
 
-To be able to use the tool, the ``python-tk`` or ``tkinter`` package would be required in addition to Python on Linux. Also make sure you have the [Desmond](https://www.deshawresearch.com/resources_desmond.html) path configured correctly (in general it is like $SCHRODINGER=/opt/schrodinger2018-1).
+To be able to use the tool, the ``python-tk`` or ``tkinter`` package would be required in addition to Python on Linux. Also make sure you have the [Desmond](https://www.deshawresearch.com/resources_desmond.html) path configured correctly (in general, it is like $SCHRODINGER=/opt/schrodinger2018-1).
 
 For systems like Ubuntu, *Tkinter* can be installed with a Linux terminal online by the following command: 
 
