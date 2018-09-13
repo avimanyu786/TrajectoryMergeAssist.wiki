@@ -16,12 +16,20 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 
 4. Your destination location{installation home} is now `/home/{username}/TrajectoryMergeAssist_v1.1.03`
 
-4. Add `{installation home}/bin` to your PATH environment
-     variable so that you may start _TrajectoryMergeAssist_ from any directory.
+5. Add `{installation home}/bin` to your PATH environment variable by adding a ":". 
+   
+   Create a new environment variable:
+ 
+   `$TMAPATH=/home/{username}/TrajectoryMergeAssist_v1.1.03/bin`
+
+   On Ubuntu 14.04 and 16.04, we have tested it by using the `/etc/environment` variable for step 5. It is recommended you do a backup of the same before making any changes.
+   
+   Now you can start _TrajectoryMergeAssist_ from   any directory.
+
 
 5. Restart your Linux session.
 
-6. Now you can launch a terminal and run _TrajectoryMergeAssist_ with the following simple command:
+6. Now you can launch a terminal and run _TrajectoryMergeAssist_ GUI with the following simple command:
 
    `tma`
 
