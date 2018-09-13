@@ -22,7 +22,8 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
  
    `$TMAPATH=/home/{username}/TrajectoryMergeAssist_v1.1.03/bin`
 
-   On Ubuntu 14.04 and 16.04, we have tested it by using the `/etc/environment` variable for step 5. It is recommended you do a backup of the same before making any changes.
+   On Ubuntu 14.04 and 16.04, we have tested it by using the `/etc/environment` variable for step 5. 
+   It is recommended you do a backup of the same before making any changes.
    
    Now you can start _TrajectoryMergeAssist_ from   any directory.
 
