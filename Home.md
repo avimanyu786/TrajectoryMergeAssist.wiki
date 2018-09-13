@@ -51,13 +51,12 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
    On Ubuntu 14.04 and 16.04, we have tested it by using the `/etc/environment` variable for this step.
    
    It is recommended you do a backup of the same before making any changes.
-   
-   Now you can start _TrajectoryMergeAssist_ from any directory.
-
-
+      
 5. Restart your Linux session.
 
-6. Now you can launch a terminal and run _TrajectoryMergeAssist_ GUI with the following simple command:
+6. Now you can start _TrajectoryMergeAssist_ from any directory containing input data. 
+
+   Launch a terminal and run _TrajectoryMergeAssist_ GUI with the following simple command:
 
    `tma`
 
