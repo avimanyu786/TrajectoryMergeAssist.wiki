@@ -23,7 +23,7 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 
 6. Now you can launch a terminal and run _TrajectoryMergeAssist_ with the following simple command:
 
-   `./tma`
+   `tma`
 
 ### Manual Usage:
 ### Prerequisites
