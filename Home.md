@@ -1,5 +1,31 @@
 ## Welcome to the TrajectoryMergeAssist wiki!
 
+### Prerequisites
+To be able to use the tool, the ``python-tk`` or ``tkinter`` package would be required in addition to Python on Linux.
+
+Please sure you have the path to [Desmond](https://www.deshawresearch.com/resources_desmond.html) configured correctly (in general, it looks like $SCHRODINGER=/opt/schrodinger2018-3). You can refer to this [guide](https://unix.stackexchange.com/questions/117467/how-to-permanently-set-environmental-variables) to make sure the path to Desmond is set correctly.
+
+For systems like Ubuntu, *Tkinter* can be installed with a Linux terminal online by the following command: 
+
+``sudo apt-get install python-tk``  
+
+For Python3 on Ubuntu, the terminal command would be: 
+
+``sudo apt-get install python3-tk``
+
+For CentOS type systems, the installation can be done via: 
+
+``sudo yum install tkinter`` 
+
+For Python3 on CentOS, the preferable command would be: 
+
+``sudo yum install python34-tkinter``
+
+or
+
+``sudo yum install python36u-tkinter``
+
+
 ### Installing on Linux
 
 Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.html) installed with its default [path](https://unix.stackexchange.com/questions/117467/how-to-permanently-set-environmental-variables) set correctly.
@@ -26,7 +52,7 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
    
    It is recommended you do a backup of the same before making any changes.
    
-   Now you can start _TrajectoryMergeAssist_ from   any directory.
+   Now you can start _TrajectoryMergeAssist_ from any directory.
 
 
 5. Restart your Linux session.
@@ -35,35 +61,9 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 
    `tma`
 
-### Manual Usage:
-### Prerequisites
-To be able to use the tool, the ``python-tk`` or ``tkinter`` package would be required in addition to Python on Linux.
+### How to use TrajectoryMergeAssist (TMA)
 
-Please sure you have the path to [Desmond](https://www.deshawresearch.com/resources_desmond.html) configured correctly (in general, it looks like $SCHRODINGER=/opt/schrodinger2018-1). You can refer to this [guide](https://unix.stackexchange.com/questions/117467/how-to-permanently-set-environmental-variables) to make sure the path to Desmond is set correctly.
-
-For systems like Ubuntu, *Tkinter* can be installed with a Linux terminal online by the following command: 
-
-``sudo apt-get install python-tk``  
-
-For Python3 on Ubuntu, the terminal command would be: 
-
-``sudo apt-get install python3-tk``
-
-For CentOS type systems, the installation can be done via: 
-
-``sudo yum install tkinter`` 
-
-For Python3 on CentOS, the preferable command would be: 
-
-``sudo yum install python34-tkinter``
-
-or
-
-``sudo yum install python36u-tkinter``
-
-### Steps to use TrajectoryMergeAssist
-
-1. The "TMA.py" or "TMA_PY3.py" file has to be present in a directory containing the following required input files and trajectories:
+1. Make sure the directory from where you start TMA contains the following required input files and trajectories:
 
     a. The "-out.cms" file
 
@@ -77,11 +77,11 @@ or
 
 3.  Navigate to the directory on a terminal window and run:
 
-    ``python TMA.py``
+    ``tma``
     
     or
         
-    ``python3 TMA_PY3.py``      *-- For Python3 Only*
+    ``tma-py3``      *-- For Python3 Only*
     
 4.  Select the "-out.cms" file
 
