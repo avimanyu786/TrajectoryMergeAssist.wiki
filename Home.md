@@ -1,5 +1,31 @@
 ## Welcome to the TrajectoryMergeAssist wiki!
 
+### Installing on Linux
+
+Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.html) installed with its default [path](https://unix.stackexchange.com/questions/117467/how-to-permanently-set-environmental-variables) set correctly.
+
+1. Open a Terminal.
+
+2. Download [TrajectoryMergeAssist_v1.1.03.tar.gz](https://github.com/avimanyu786/TrajectoryMergeAssist/releases/download/v1.1.03/TrajectoryMergeAssist_v1.1.03.tar.gz) from Releases:
+
+   `wget https://github.com/avimanyu786/TrajectoryMergeAssist/releases/download/v1.1.03/TrajectoryMergeAssist_v1.1.03.tar.gz`
+
+3. Extract the tarball package:
+
+   `tar -xvzf TrajectoryMergeAssist_v1.1.03.tar.gz`
+
+4. Your destination location{installation home} is now `/home/{username}/TrajectoryMergeAssist_v1.1.03`
+
+4. Add `{installation home}/bin` to your PATH environment
+     variable so that you may start _TrajectoryMergeAssist_ from any directory.
+
+5. Restart your Linux session.
+
+6. Now you can launch a terminal and run _TrajectoryMergeAssist_ with the following simple command:
+
+   `./tma`
+
+### Manual Usage:
 ### Prerequisites
 To be able to use the tool, the ``python-tk`` or ``tkinter`` package would be required in addition to Python on Linux.
 
