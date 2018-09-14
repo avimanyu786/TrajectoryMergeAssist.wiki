@@ -93,3 +93,7 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 8.  Wait until the "...Done!" message
 
 9.  The new merged trajectory along-with the new "-out.cms" file can be found in the same working directory.
+
+#### Optional Step 
+
+If you have more than two trajectories, use the new merged trajectory to merge with the 3rd and so on.
