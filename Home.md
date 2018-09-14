@@ -28,7 +28,7 @@ or
 
 ### Installing on Linux
 
-Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.html) installed with its default [path](https://unix.stackexchange.com/questions/117467/how-to-permanently-set-environmental-variables) set correctly.
+Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.html) installed with its default [path](https://unix.stackexchange.com/questions/117467/how-to-permanently-set-environmental-variables) set correctly and all [prerequisites](https://github.com/avimanyu786/TrajectoryMergeAssist/wiki#prerequisites), proceed as follows:
 
 1. Open a Terminal.
 
