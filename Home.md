@@ -42,16 +42,16 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 
 4. Your destination location{installation home} is now `/home/{username}/tma_v1.2`
 
-5. Add `{installation home}/bin` to your PATH environment variable by adding a ":". 
+5. On Ubuntu 14.04 and 16.04, we have tested it by using the `/etc/environment` variable for this step.
+   
+   It is recommended you do a backup of the same before making any changes.
+
+   Add `{installation home}/bin` to your PATH environment variable by adding a ":". 
    
    Create a new environment variable:
  
    `$TMAPATH=/home/{username}/tma_v1.2/bin`
-
-   On Ubuntu 14.04 and 16.04, we have tested it by using the `/etc/environment` variable for this step.
-   
-   It is recommended you do a backup of the same before making any changes.
-      
+     
 5. Restart your Linux session.
 
 6. Now you can start _TrajectoryMergeAssist_ from any directory containing input data. 
