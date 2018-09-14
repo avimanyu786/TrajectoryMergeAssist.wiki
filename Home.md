@@ -34,7 +34,7 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 
 2. Download [tma_v1.2.tar.gz](https://github.com/avimanyu786/TrajectoryMergeAssist/releases/download/v1.2/tma_v1.2.tar.gz) from Releases:
 
-   `wget hhttps://github.com/avimanyu786/TrajectoryMergeAssist/releases/download/v1.2/tma_v1.2.tar.gz`
+   `wget https://github.com/avimanyu786/TrajectoryMergeAssist/releases/download/v1.2/tma_v1.2.tar.gz`
 
 3. Extract the tarball package:
 
