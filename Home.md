@@ -10,7 +10,7 @@ To use the installer, just use a terminal and run:
 
 tma-setup.sh will also set the path for you.
 
-Launch a terminal and run _TrajectoryMergeAssist_ GUI with the following simple command:
+Run _TrajectoryMergeAssist_ GUI with the following simple command:
 
 `tma`
 
