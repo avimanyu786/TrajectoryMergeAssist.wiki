@@ -1,4 +1,22 @@
-## Welcome to the TrajectoryMergeAssist wiki!
+# Welcome to the TrajectoryMergeAssist wiki!
+
+## Easy Installer
+
+To use the installer, just use a terminal and run:
+
+`chmod +x tma-setup.sh`
+
+`./tma-setup.sh`
+
+tma-setup.sh will also set the path for you.
+
+Launch a terminal and run _TrajectoryMergeAssist_ GUI with the following simple command:
+
+`tma`
+
+Supported Linux Distros for the installer: Debian based, CentOS, Fedora and RHEL
+
+## Manual Installation
 
 ### Prerequisites
 To be able to use the tool, the ``python-tk`` or ``tkinter`` package would be required in addition to Python on Linux.
@@ -70,7 +88,7 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 
     c. The second trajectory directory from an extended Desmond MD simulation.
 
-2.  It is strongly recommended to work with the above files from a location like:
+2.  It is recommended to work with the above files from a location like:
     
     ``/home/username/directory/``
 
