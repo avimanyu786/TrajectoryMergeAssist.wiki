@@ -2,7 +2,10 @@
 
 ## Easy Installer
 
-To use the installer, just use a terminal and run:
+Download the **[installer](https://github.com/avimanyu786/TrajectoryMergeAssist/releases/download/v2.0/tma-setup.sh)**.
+
+
+To install, just use a terminal and run:
 
 `chmod +x tma-setup.sh`
 
