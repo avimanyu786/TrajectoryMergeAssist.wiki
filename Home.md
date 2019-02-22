@@ -7,9 +7,9 @@ Download the **[installer](https://github.com/avimanyu786/TrajectoryMergeAssist/
 
 To install, just use a terminal and run:
 
-`chmod +x tma-setup.sh`
+`chmod +x tma_v2.1-setup.sh`
 
-`./tma-setup.sh`
+`./tma_v2.1-setup.sh`
 
 tma-setup.sh will also set the path for you.
 
