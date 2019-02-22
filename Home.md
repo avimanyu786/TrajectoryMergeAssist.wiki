@@ -92,7 +92,7 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 
     b. The first trajectory directory (name ends with "_trj")
 
-    c. The second trajectory directory from an extended Desmond MD simulation.
+    c. The second trajectory directory from an extended Desmond MD simulation
 
 2.  It is recommended to work with the above files from a location like:
     
@@ -124,7 +124,7 @@ Assuming you have [Desmond](https://www.deshawresearch.com/resources_desmond.htm
 
     a. The first trajectory file (name ends with ".xtc")
 
-    b. The second trajectory file (also ends with ".xtc")
+    b. The second trajectory file from an extended GROMACS MD simulation
 
 2.  It is recommended to work with the above files from a location like:
     
